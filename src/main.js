@@ -1,9 +1,9 @@
 // TODO: replace with your real group members. Put images in public/members/
 const members = [
-  { name: 'Member 1 Full Name', img: '/members/member1.svg' },
-  { name: 'Member 2 Full Name', img: '/members/member2.svg' },
-  { name: 'Member 3 Full Name', img: '/members/member3.svg' },
-  { name: 'Member 4 Full Name', img: '/members/member4.svg' },
+  { name: 'Franscine Mae Nailon', img: '/members/franscine.svg' },
+  { name: 'Veronica May Modesto', img: '/members/nica.svg' },
+  { name: 'Vince Nino Dugho', img: '/members/vince.svg' },
+
 ]
 
 document.getElementById('members').innerHTML = members.map((m, i) => `
